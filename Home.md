@@ -1,6 +1,6 @@
 # Welcome to the VenatorMali_Game wiki!
-
-## Game Managers:
+## Classes, managers and systems
+### Game Managers:
 * Game Engine / Game Manager (Core loop)
 * Input Manager
 * Physics Manager
@@ -11,11 +11,11 @@
 * UI Manager
 * Audio Manager
 
-## Game Systems:
+### Game Systems:
 * Health System
 * Inventory System
 
-## Game Classes:
+### Game Classes:
 * [Base Game Object](https://github.com/ZonkedHobgoblin/VenatorMali_Game/wiki/Game-Objects)
 * Player class
 
