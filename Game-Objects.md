@@ -10,4 +10,4 @@ Objects contain the following inputs on init:
 * `object_id` | Int - Automatically assigned by SceneManager
 * `X` and `Y` | Float - Object's position in the level
 * `Width` and `Height` | Float - Object's hitbox dimensions
-* z_index | Int - Objects z-index in the level (Such as background, foreground, etc)
+* `z_index` | Int - Objects z-index in the level (Such as background, foreground, etc)
