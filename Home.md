@@ -26,3 +26,10 @@
 3. After that, it draws the window and gets a reference to the pygame clock - then it starts the core loop
 
 ### Core Loop
+During the loop, the engine will:
+1. Calculate the current DeltaTime
+2. Tell the input manager to clear it's current inputs
+3. For every pygame event, it checks for any quit events - and ends the loop if detected while setting `running` to `False`
+4. In the for each loop, it tells the input manager to update it's input with the passed event
+5. It will check if the game is paused, and if so it will not continue past this point <---- Unfinished logic
+6. If not paused, the engine will update the screen/draw <---- Temp until renderer/level manager is implemented
