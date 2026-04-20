@@ -11,3 +11,11 @@ Objects contain the following inputs on init:
 * `X` and `Y` | Float - Object's position in the level
 * `Width` and `Height` | Float - Object's hitbox dimensions
 * `z_index` | Int - Objects z-index in the level (Such as background, foreground, etc)
+
+Current valid tags:
+* `player` - For player actor
+* `damageable` - Anything in the level that can be damaged
+* `actor` - For objects like the players and enemies
+* `physics_object` - Anything that should have physics, from gravity and movement to collisions
+* `interactable` - Anything in the level that can be interacted with
+* `enemy` - For enemy actors
