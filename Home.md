@@ -10,10 +10,12 @@
 * Camera Manager
 * UI Manager
 * Audio Manager
+* Resource Manager
 
 ### Game Systems:
 * Health System
 * Inventory System
+* AI Controller
 
 ### Game Classes:
 * [Base Game Object](https://github.com/ZonkedHobgoblin/VenatorMali_Game/wiki/Game-Objects)
