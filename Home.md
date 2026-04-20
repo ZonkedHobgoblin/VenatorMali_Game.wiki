@@ -16,7 +16,7 @@
 * Inventory System
 
 ## Game Classes:
-* Base Game Object
+* [Base Game Object](https://github.com/ZonkedHobgoblin/VenatorMali_Game/wiki/Game-Objects)
 * Player class
 
 # How the game logic/structure works
