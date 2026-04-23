@@ -1,4 +1,4 @@
-# Welcome to the VenatorMali_Game wiki!
+# VenatorMali_Game wiki
 ## Classes, managers and systems
 ### Game Managers:
 * Game Engine / Game Manager (Core loop)
