@@ -34,4 +34,11 @@ During the loop, the engine will:
 3. For every pygame event, it checks for any quit events - and ends the loop if detected while setting `running` to `False`
 4. In the for each loop, it tells the input manager to update it's input with the passed event
 5. It will check if the game is paused, and if so it will not continue past this point <---- Unfinished logic
-6. If not paused, the engine will update the screen/draw <---- Temp until renderer/level manager is implemented
+6. If not paused, the engine will update the screen/draw <---- Temp until renderer is implemented
+5. Once pygame event `pygame.QUIT`is called, the loop breaks and `pygame.quit()` is performed, killing the game
+
+## Core Logic - Scripts:
+Since we're aiming for a decoupled, OOP oriented architecture for our project, the logic is split up into numerous different managers, but you can find the main logic/initialization and handling of managers in either Game Manager (Our game engine / backend stuff), or Scene Manager (Handles stuff that are purely related to the current scene/level)
+
+* Scene Manager
+* Game Manager (Game Engine)
