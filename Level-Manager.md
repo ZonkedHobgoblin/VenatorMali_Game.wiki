@@ -1,0 +1,12 @@
+# Level Manager
+### Primary Jobs of the level manager are to:
+* Parse map data (JSON or anything to do with Tiled, I'll look into it)
+* Spawn/instantiating entities (From the map data), like game objects, the player, enemies
+* Tracking the state of the level (So like if the goal has been achieved for that level, from all enemies killed to getting the exit)
+* Transitioning levels (Signal the scene manager to start up the managers again into a new level)
+* Pass collision data and objects in level to scene manager, for that to be further passed onto physics manager
+* Passes relevant rendering info to the scene manager, to then be passed to the renderer (Also, for passing to scene manager we can do methods/functions that return the relevant info, and call them in scene manager)
+
+## Handling rendering
+### Should handle rendering by
+* Tile Layers (from our tiled level), hand off our tile coords and which tile it is, maybe an array of dicts that are tile name/id and coord, to the scene manager
