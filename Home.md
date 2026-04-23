@@ -3,6 +3,7 @@
 ### Game Managers:
 * Game Engine / Game Manager (Core loop)
 * Input Manager
+* [Level Manager](https://github.com/ZonkedHobgoblin/VenatorMali_Game/wiki/Level-Manager)
 * Physics Manager
 * Scene Manager
 * Event Manager
@@ -11,11 +12,13 @@
 * UI Manager
 * Audio Manager
 * Resource Manager
+* Renderer
 
 ### Game Systems:
 * Health System
 * Inventory System
-* AI Controller
+* AI Controller (Base)
+* Sprite Handler
 
 ### Game Classes:
 * [Base Game Object](https://github.com/ZonkedHobgoblin/VenatorMali_Game/wiki/Game-Objects)
