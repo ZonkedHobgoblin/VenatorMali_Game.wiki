@@ -10,3 +10,14 @@
 ## Handling rendering
 ### Should handle rendering by
 * Tile Layers (from our tiled level), hand off our tile coords and which tile it is, maybe an array of dicts that are tile name/id and coord, to the scene manager
+
+## Working with other managers
+* Resource coordination: Read map metadata, determine required tilesets and assets, instruct the Resource Manager to load them
+* Camera limits: Figure out the maximum width and height of the map and passes the boundaries to the Camera Manager
+* Audio initialization: Pass the level specific background music and ambient sounds to the Audio Manager
+* Trigger zones: Tiled layers for triggers, if player is in tile, trigger an event on the event manager
+* Navigation: Processes walkable tiles or collision to be passed to the scene man for AI Controllers
+
+## Lifecycle & Cleanup
+* Level reset: Safely destroy all level specific entities, clear collision, etc before signalling the Scene Manager to load the next environment
+* Spawn & Checkpoint Handling: Parse initial spawn points and level checkpoints, sending the spawn coordinates to the Scene/Save Managers
